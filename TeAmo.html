@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Para mi Esposa</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background-image: url('FONDO.jpg'); /* tu fondo */
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center;
+      color: #fff;
+    }
+
+    h1 {
+      text-align: center;
+      margin: 30px;
+      font-size: 2.5em;
+      color: #ffe4e1;
+      text-shadow: 2px 2px 8px #000;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      background: rgba(0, 0, 0, 0.6);
+      border-radius: 15px;
+      padding: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+    }
+
+    .card img {
+      width: 250px;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 15px;
+    }
+
+    .card p {
+      flex: 1;
+      font-size: 1.1em;
+      line-height: 1.5em;
+      color: #ffe4e1;
+      margin: 0;
+    }
+
+    .card::after {
+      content: "❤";
+      font-size: 1.5em;
+      margin-left: 10px;
+      animation: heartbeat 1.5s infinite;
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.3); }
+    }
+  </style>
+</head>
+<body>
+  <h1>Te Amo Mucho Mi Amor</h1>
+  <div class="container">
+    <!-- Caja 1 -->
+    <div class="card">
+      <img src="foto1.jpg" alt="Foto 1">
+      <p>
+        Mi amor, contigo descubrí que la felicidad no está en los grandes momentos, sino en cada detalle a tu lado. En tu risa, en tu mirada y en tu abrazo encontré mi hogar. Gracias por ser mi vida entera.
+      </p>
+    </div>
+
+    <!-- Caja 2 -->
+    <div class="card">
+      <img src="foto2.jpg" alt="Foto 2">
+      <p>
+        Eres la razón de mis sonrisas, la calma en mis días y la fuerza en mis momentos difíciles. Gracias por caminar a mi lado, por enseñarme cada día lo hermoso que es amar y ser amado. Te amo con todo mi ser.
+      </p>
+    </div>
+
+    <!-- Caja 3 -->
+    <div class="card">
+      <img src="foto3.jpg" alt="Foto 3">
+      <p>
+        Si la vida me diera la oportunidad de elegir mil veces, en cada una volvería a elegirte a ti. Porque en ti encontré amor, paz y el sentido de todo. Eres mi todo, mi eterna compañera.
+      </p>
+    </div>
+
+    <!-- Caja 4 -->
+    <div class="card">
+      <img src="foto4.jpg" alt="Foto 4">
+      <p>
+        Prometo seguir amándote cada día como el primero, cuidarte como lo más valioso que tengo y recordarte siempre cuánto significas para mí. Eres mi presente, mi futuro y mi siempre.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
